@@ -1,0 +1,11 @@
+# Dataset (too large for GitHub)
+*.hdf5
+
+# Python
+__pycache__/
+*.pyc
+*.pth
+*.pt
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
